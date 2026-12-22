@@ -1,0 +1,22 @@
+﻿==================== 2026-12-22 22:46:20 [start.log] ====================
+2026-12-22 22:46:21 [INFO] Starting Indian Sign Language Recognition System launcher
+2026-12-22 22:46:21 [INFO] Project root: C:\Users\YESWANTH\Downloads\ISL_Recognition\ISL_Recognition_System
+2026-12-22 22:46:21 [INFO] Log file: C:\Users\YESWANTH\Downloads\ISL_Recognition\ISL_Recognition_System\logs\start.log
+2026-12-22 22:46:21 [INFO] Configured endpoints: Backend=http://127.0.0.1:5000, Frontend=http://127.0.0.1:5173
+2026-12-22 22:46:21 [WARN] Missing or incomplete prerequisites detected. Running automated installer/repair...
+2026-12-22 22:46:39 [OK] Prerequisites repaired successfully.
+2026-12-22 22:46:42 [ERROR] Port 5173 is already in use by an unrelated process: node.exe (PID 11784).
+2026-12-22 22:46:42 [INFO] Update FRONTEND_PORT in .env or stop that process, then run start.bat again.
+==================== 2026-12-22 22:47:48 [start.log] ====================
+2026-12-22 22:47:48 [INFO] Starting Indian Sign Language Recognition System launcher
+2026-12-22 22:47:48 [INFO] Project root: C:\Users\YESWANTH\Downloads\ISL_Recognition\ISL_Recognition_System
+2026-12-22 22:47:48 [INFO] Log file: C:\Users\YESWANTH\Downloads\ISL_Recognition\ISL_Recognition_System\logs\start.log
+2026-12-22 22:47:48 [INFO] Configured endpoints: Backend=http://127.0.0.1:5000, Frontend=http://127.0.0.1:5173
+2026-12-22 22:47:49 [OK] Environment and dependency health check passed.
+2026-12-22 22:47:53 [OK] Redis cache server is active on port 6379 (PID 3980).
+2026-12-22 22:47:53 [OK] Backend is already running on port 5000 (PID 708).
+2026-12-22 22:47:53 [INFO] Starting React Vite frontend on http://127.0.0.1:5173...
+2026-12-22 22:47:53 [INFO] Frontend launched (PID 19288). Waiting for http://127.0.0.1:5173...
+2026-12-22 22:47:54 [OK] Frontend is live at http://127.0.0.1:5173 (PID 19288).
+2026-12-22 22:47:54 [INFO] Opening http://127.0.0.1:5173 in default browser...
+2026-12-22 22:47:54 [OK] Application startup complete! Frontend: http://127.0.0.1:5173 | Backend: http://127.0.0.1:5000

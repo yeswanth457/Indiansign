@@ -1,0 +1,84 @@
+{
+  "dataset_type": "real_signer_recordings",
+  "is_synthetic_test": false,
+  "test_clips": 280,
+  "num_classes": 35,
+  "test_signers": [
+    "kaggle_islrtc_test",
+    "kaggle_prathu_test"
+  ],
+  "models": {
+    "mlp_baseline": {
+      "top1_accuracy": 0.8893,
+      "precision_macro": 0.8955,
+      "recall_macro": 0.8899,
+      "macro_f1": 0.8834,
+      "signer_wise_accuracy": {
+        "kaggle_islrtc_test": 0.8273,
+        "kaggle_prathu_test": 0.9294
+      },
+      "inference_ms": 0.21,
+      "fps": 4771.3,
+      "model_size_mb": 0.672
+    },
+    "cnn_gru_fp32": {
+      "top1_accuracy": 0.875,
+      "precision_macro": 0.8898,
+      "recall_macro": 0.874,
+      "macro_f1": 0.8709,
+      "signer_wise_accuracy": {
+        "kaggle_islrtc_test": 0.7636,
+        "kaggle_prathu_test": 0.9471
+      },
+      "inference_ms": 1.485,
+      "fps": 673.3,
+      "model_size_mb": 1.489,
+      "calibrated_threshold": 0.6
+    },
+    "cnn_gru_int8_onnx": {
+      "top1_accuracy": 0.8714,
+      "precision_macro": 0.8848,
+      "recall_macro": 0.8705,
+      "macro_f1": 0.8674,
+      "signer_wise_accuracy": {
+        "kaggle_islrtc_test": 0.7545,
+        "kaggle_prathu_test": 0.9471
+      },
+      "inference_ms": 0.59,
+      "fps": 1694.0,
+      "model_size_mb": 0.953
+    },
+    "spoter_transformer": {
+      "top1_accuracy": 0.8929,
+      "precision_macro": 0.9052,
+      "recall_macro": 0.8937,
+      "macro_f1": 0.8927,
+      "signer_wise_accuracy": {
+        "kaggle_islrtc_test": 0.7818,
+        "kaggle_prathu_test": 0.9647
+      },
+      "inference_ms": 1.397,
+      "fps": 715.6,
+      "model_size_mb": 3.091
+    },
+    "ensemble_3model": {
+      "top1_accuracy": 0.8964,
+      "precision_macro": 0.9063,
+      "recall_macro": 0.8969,
+      "macro_f1": 0.8966,
+      "signer_wise_accuracy": {
+        "kaggle_islrtc_test": 0.7909,
+        "kaggle_prathu_test": 0.9647
+      },
+      "inference_ms": 3.138,
+      "fps": 318.7,
+      "model_size_mb": 5.251,
+      "weights": {
+        "spoter": 0.6,
+        "mlp": 0.3,
+        "cnn_gru": 0.1
+      },
+      "calibrated_threshold": 0.55
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "weights": {
+    "spoter": 0.6,
+    "mlp": 0.3,
+    "cnn_gru": 0.1
+  },
+  "val_macro_f1": 0.9235,
+  "confidence_threshold": 0.55,
+  "smoothing_window": 5
+}

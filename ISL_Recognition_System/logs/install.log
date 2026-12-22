@@ -1,0 +1,32 @@
+﻿==================== 2026-12-22 22:46:21 [install.log] ====================
+2026-12-22 22:46:21 [INFO] Starting intelligent installation for Indian Sign Language Recognition System
+2026-12-22 22:46:21 [INFO] Detected project root: C:\Users\YESWANTH\Downloads\ISL_Recognition\ISL_Recognition_System
+2026-12-22 22:46:21 [INFO] Log file: C:\Users\YESWANTH\Downloads\ISL_Recognition\ISL_Recognition_System\logs\install.log
+2026-12-22 22:46:21 [INFO] Inspecting project structure and dependency manifests...
+2026-12-22 22:46:21 [OK] Detected Python backend (Flask REST API + MediaPipe/OpenCV).
+2026-12-22 22:46:21 [OK] Detected React + Vite frontend in frontend/.
+2026-12-22 22:46:21 [INFO] Project runtime.txt specifies: python-3.10.13 (compatible with Python 3.9 - 3.12)
+2026-12-22 22:46:21 [INFO] Selected frontend package manager: npm
+2026-12-22 22:46:22 [OK] Internet connectivity verified (PyPI reachable).
+2026-12-22 22:46:22 [INFO] Checking Python installation (minimum >= 3.9.0)...
+2026-12-22 22:46:22 [OK] Found Python 3.13.5 at C:\Users\YESWANTH\Downloads\ISL_Recognition\ISL_Recognition_System\.venv\Scripts\python.exe
+2026-12-22 22:46:22 [INFO] Checking Node.js installation (minimum >= 18.0.0)...
+2026-12-22 22:46:22 [OK] Found Node.js v22.17.0
+2026-12-22 22:46:22 [OK] Verified package manager 'npm'.
+2026-12-22 22:46:22 [OK] Redis server detected on Windows.
+2026-12-22 22:46:22 [INFO] Validating required project directories and configuration...
+2026-12-22 22:46:22 [FIX] Created missing directory: data\logs
+2026-12-22 22:46:22 [FIX] Created missing directory: assets
+2026-12-22 22:46:22 [OK] Created .env from .env.example (preserved future user edits).
+2026-12-22 22:46:22 [OK] Verified hand_landmarker.task (7.46 MB).
+2026-12-22 22:46:22 [INFO] Setting up Python virtual environment at .venv...
+2026-12-22 22:46:22 [OK] Existing .venv is healthy.
+2026-12-22 22:46:23 [OK] pip upgraded inside .venv.
+2026-12-22 22:46:23 [INFO] Installing backend dependencies from requirements.txt...
+2026-12-22 22:46:24 [INFO] Installing frontend dependencies in frontend/ using npm...
+2026-12-22 22:46:37 [OK] Frontend dependencies installed cleanly.
+2026-12-22 22:46:37 [INFO] Running final installation health validation...
+2026-12-22 22:46:38 [OK] Python backend imports verified (flask, flask_cors, cv2, mediapipe, numpy, dotenv, requests).
+2026-12-22 22:46:38 [OK] Frontend Vite toolchain verified at frontend/node_modules/.bin/vite.cmd.
+2026-12-22 22:46:38 [OK] INSTALLATION SUCCESSFUL! Run start.bat to launch the application.
+2026-12-22 22:46:38 [INFO] Full log saved to: C:\Users\YESWANTH\Downloads\ISL_Recognition\ISL_Recognition_System\logs\install.log
